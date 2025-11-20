@@ -1,0 +1,15 @@
+# 🧠 Environment variables (keep secrets safe)
+.env
+
+# 🗂️ Dependency directories
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ⚙️ Output / build artifacts
+dist/
+
+build/
+tmp/
+temp/
